@@ -1,6 +1,8 @@
 # Deployment and ownership
 
-Production URL: https://tally-personal-archive.jamesbonds520.chatgpt.site
+Primary URL (GitHub Pages): https://jameslovecs.github.io/tally-personal-archive/
+
+Sites mirror: https://tally-personal-archive.jamesbonds520.chatgpt.site
 
 Public source: https://github.com/Jameslovecs/tally-personal-archive
 
@@ -8,13 +10,15 @@ The published application is static. No paid service, backend, account provider,
 
 ## Sites
 
-The current site is hosted with Sites. It serves `dist/`, with public audience enabled. Publishing uses a temporary repository credential held outside source and a built archive containing the hosting manifest and static files. Never put the temporary credential in Git or documentation.
+The mirror is hosted with Sites. It serves `dist/`, with public audience enabled. Publishing uses a temporary repository credential held outside source and a built archive containing the hosting manifest and static files. Never put the temporary credential in Git or documentation.
 
 For changes via the Sites workflow: open the existing Site with its source credential, edit, run the checks, package the exact source commit with `dist/`, save that version, and deploy it to the existing public audience. An ordinary push to the GitHub mirror alone does not update the Sites deployment.
 
-## Free self-hosting alternative: GitHub Pages
+## Free primary hosting: GitHub Pages
 
-This repository includes a GitHub Actions deployment workflow. To enable an independently owned free public Pages deployment:
+GitHub Pages is enabled, and the initial deployment succeeded. Every push to `main` automatically tests and republishes `dist/`. This is directly controlled by the Jameslovecs repository owner. No paid plan was enabled.
+
+To reproduce the setup in a fork:
 
 1. In the public repository, open Settings → Pages and set Source to GitHub Actions.
 2. Run the `Deploy static site` workflow manually, or push a commit to `main` after Pages is configured.

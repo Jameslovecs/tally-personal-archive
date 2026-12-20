@@ -4,7 +4,11 @@
 
 ## Try it
 
-Public site: https://tally-personal-archive.jamesbonds520.chatgpt.site
+Public site (free GitHub Pages): https://jameslovecs.github.io/tally-personal-archive/
+
+Sites mirror: https://tally-personal-archive.jamesbonds520.chatgpt.site
+
+Each address has separate browser storage. Pick one for everyday use; use backup/restore to move your archive between them.
 
 Open the site to explore a clearly labeled fictional ten-year sample. Select **Open my archive** to start with your own data. No account, API key, paid service, or signup is required.
 

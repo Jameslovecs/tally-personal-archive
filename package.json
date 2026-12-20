@@ -1,0 +1,17 @@
+{
+  "name": "tally-personal-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first personal shopping archive",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check dist/app.js && node --check dist/core.js && node --check dist/db.js",
+    "test:e2e": "playwright test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
